@@ -1,0 +1,161 @@
+/* Main container */
+.search-result {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+/* Layout container */
+.result-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+/* Left side - Info section */
+.result-info {
+  flex: 1;
+}
+
+.result-info h3 {
+  margin: 0 0 16px 0;
+  color: #1e293b;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.info-grid {
+  display: grid;
+  gap: 12px;
+}
+
+.info-item {
+  display: flex;
+  gap: 8px;
+}
+
+.info-item label {
+  color: #64748b;
+  font-weight: 500;
+  min-width: 120px;
+}
+
+.info-item span {
+  color: #1e293b;
+}
+
+/* Right side - Score section */
+.score-display {
+  text-align: center;
+  min-width: 180px;
+  padding: 16px;
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.score-label {
+  color: #64748b;
+  font-size: 0.875rem;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.score-value {
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  margin: 8px 0;
+  padding: 8px;
+}
+
+.good-score {
+  color: #22c55e;
+}
+
+.bad-score {
+  color: #ef4444;
+}
+
+.score-range {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.score-max {
+  color: #6d9876;
+  font-size: 0.875rem;
+}
+
+.score-status {
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+}
+
+.status-good {
+  background: #f0fdf4;
+  color: #22c55e;
+}
+
+.status-bad {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+/* Responsive styles */
+@media (max-width: 640px) {
+  .search-result {
+    padding: 16px;
+  }
+
+  .result-container {
+    flex-direction: column;
+  }
+
+  .score-display {
+    width: 100%;
+    margin-top: 16px;
+  }
+
+  .info-item {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .info-item label {
+    min-width: auto;
+  }
+
+  .score-value {
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1;
+    margin: 8px 0;
+    padding: 8px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 2px;
+    }
+
+    .score-number {
+    display: inline-block;
+    }
+
+    .score-max {
+    color: #64748b;
+    font-size: 32px;
+    font-weight: 500;
+    }
+}
